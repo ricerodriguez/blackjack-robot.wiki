@@ -1,0 +1,4 @@
+# Results
+The printings came out to be warped and shrunk to much to allow for the bushing to be placed into their proper holes for the flipper. The dealer's side walls were not thick enough and resulted in the base splitting from the walls. Modified the parts, hopefully, the next print will be better.
+
+Update: 3d printing proved to difficult to get consistent results for the mechanical aspects of this project so a wood prototype was made as a substitute, It kept all major design aspects of the 3d printed one but was made of MDF cut and drilled into the sides then glued together. The resulting prototype proved usable and consistent in dealing results.
