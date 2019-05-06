@@ -1,0 +1,1 @@
+The gui displays each players hand, score, and bet onto a monitor handled by the RPI. During set up you can set the number of players and their names.
