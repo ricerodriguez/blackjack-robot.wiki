@@ -1,0 +1,1 @@
+Testing was done in parts and showed that individually the dealer worked in conjunction with the controller board and the PUI worked. The OCR proved temperamental and could not recognize cards sometimes.
