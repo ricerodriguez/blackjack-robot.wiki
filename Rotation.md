@@ -1,0 +1,1 @@
+The rotation was handled by a servo mounted to a small lazy Susan. Everything was mounted onto the top of this and turned with the servo.
