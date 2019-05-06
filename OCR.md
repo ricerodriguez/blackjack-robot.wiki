@@ -1,0 +1,1 @@
+The card dealer would use a camera to image the top left corner of each card and using OCR algorithms on the filtered contour image to get the rank and suit of each card for use by the gui and the dealer algorithm.  
